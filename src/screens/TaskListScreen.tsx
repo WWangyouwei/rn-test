@@ -324,7 +324,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
     color: '#212529',
     flex: 1,
-    marginRight: 12,
+    marginRight: 13,
   },
   priorityBadge: {
     paddingHorizontal: 8,
